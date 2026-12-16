@@ -6,7 +6,7 @@
 
 ## Ссылки
 
-- **Презентация:** [вставить ссылку]
+- **Презентация:** https://docs.google.com/presentation/d/1rsuJtoTWl08TIeXZFvEoAvG1iRHBEsSB/edit?usp=share_link&ouid=106563236842216319410&rtpof=true&sd=true
 - **Figma:** https://gear-birch-94199451.figma.site
 - **Live-сайт:** https://asemkka.github.io/currency-convertor/
 
